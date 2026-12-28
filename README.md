@@ -1,6 +1,6 @@
 # 출결·장려금 매니저
 
-**[▶ 바로 사용하기][https://nmaerd.github.io/attendance-manager/attendance-manager.html]**
+**[▶ 바로 사용하기][(https://nmaerd.github.io/attendance-manager/attendance-manager.html)**
 
 동아일보 AI Lab의 K-디지털 트레이닝(KDT) 과정인 「AI Agent를 활용한 디지털 미디어 콘텐츠 Innovator」(AI에이전트 기반 AI 자동화 시스템 구축 실무과정) 5기 훈련생이 자신의 출결 상태를 직접 관리하는 웹 앱입니다.
 지각·조퇴·외출·결석·휴가를 입력하면 과정 규정에 맞춰 출석률을 계산하고, 이번 차수에 훈련장려금을 받을 수 있는지와 수료·제적 기준까지 남은 여유를 보여줍니다.
